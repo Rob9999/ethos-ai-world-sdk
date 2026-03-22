@@ -1,0 +1,67 @@
+{
+    "format_version": "2.0.0",
+    "root": {
+        "id": "root",
+        "name": "World Root",
+        "components": {
+            "transform": {
+                "position": [
+                    0,
+                    0,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "scale": [
+                    1,
+                    1,
+                    1
+                ]
+            }
+        },
+        "children": [
+            {
+                "id": "hello-cube-001",
+                "name": "HelloCube",
+                "components": {
+                    "transform": {
+                        "position": [
+                            0,
+                            1,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ]
+                    },
+                    "geometry": {
+                        "type": "box",
+                        "dimensions": [
+                            1,
+                            1,
+                            1
+                        ]
+                    },
+                    "material": {
+                        "color": [
+                            0.2,
+                            0.6,
+                            1.0
+                        ],
+                        "metallic": 0.3
+                    }
+                }
+            }
+        ]
+    }
+}
