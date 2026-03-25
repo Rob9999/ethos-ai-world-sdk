@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.104.0] — 2026-03-25
+
+### Changed
+- TRADEMARK.md and .github/CLA.md added to repository
+
 ## [Unreleased]
 
 ### Added
