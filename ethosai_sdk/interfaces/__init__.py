@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MPL-2.0
+
 """EthosAI SDK Interfaces."""
 
 from ethosai_sdk.interfaces.world_base import *  # noqa: F401,F403

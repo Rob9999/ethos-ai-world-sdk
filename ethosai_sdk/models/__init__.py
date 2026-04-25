@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MPL-2.0
+
 """Public API models."""
 
 from ethosai_sdk.models.auth import LoginRequest, TokenResponse  # noqa: F401

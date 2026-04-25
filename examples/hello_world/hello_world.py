@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MPL-2.0
+
 """Hello World — minimal EthosAI World Pack example.
 
 Demonstrates:

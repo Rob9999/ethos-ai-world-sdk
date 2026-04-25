@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MPL-2.0
+
 """Public API models — auto-extracted by extract_sdk.py."""
 
 from __future__ import annotations
