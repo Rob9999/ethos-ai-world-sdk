@@ -16,6 +16,3 @@ class UserResponse(BaseModel):
     role: str
     created_at: str
     created_by: str
-
-
-

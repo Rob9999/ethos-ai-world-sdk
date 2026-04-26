@@ -14,6 +14,7 @@ from dataclasses import asdict, dataclass, field
 from typing import Any, Optional
 from typing import Protocol
 
+
 class Material:
     """Engineering material with physical properties.
 
@@ -64,4 +65,3 @@ class Material:
         if "color_rgb" in data:
             data["color_rgb"] = tuple(data["color_rgb"])
         return cls(**{k: v for k, v in data.items() if k in cls.__dataclass_fields__})
-

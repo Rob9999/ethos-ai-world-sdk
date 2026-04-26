@@ -18,6 +18,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+
 class WorldPackInfo:
     """Metadata about a loaded World Pack."""
 
@@ -39,6 +40,7 @@ class WorldPackInfo:
     requires_network: bool = False
     requires_llm: bool = False
     data_classification_ceiling: str = "INTERNAL"
+
 
 class WorldManager:
     """Manages all loaded World Packs and their lifecycle."""
@@ -116,4 +118,3 @@ class WorldManager:
     def remove(self, pack_id: str) -> bool:
         """Unregister a pack (does not delete files)."""
         return self._packs.pop(pack_id, None) is not None
-

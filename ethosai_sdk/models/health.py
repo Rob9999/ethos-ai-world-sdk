@@ -14,6 +14,3 @@ class HealthResponse(BaseModel):
     status: str = "ok"
     version: str
     timestamp: datetime = Field(default_factory=datetime.utcnow)
-
-
-

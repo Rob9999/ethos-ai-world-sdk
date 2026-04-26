@@ -13,6 +13,7 @@ from dataclasses import dataclass, field
 from enum import Enum, auto
 from typing import Any, Optional
 
+
 class SimState(Enum):
     """Simulation lifecycle states."""
 
@@ -22,6 +23,7 @@ class SimState(Enum):
     PAUSED = auto()
     COMPLETED = auto()
     ERROR = auto()
+
 
 class Vector3:
     """A simple 3D vector."""
@@ -50,6 +52,7 @@ class Vector3:
     def magnitude(self) -> float:
         return (self.x**2 + self.y**2 + self.z**2) ** 0.5
 
+
 class Transform3D:
     """Position + rotation + scale in 3D space."""
 
@@ -57,6 +60,7 @@ class Transform3D:
     rotation: Vector3 = field(default_factory=Vector3)
     """Euler angles in degrees (roll, pitch, yaw)."""
     scale: Vector3 = field(default_factory=lambda: Vector3(1.0, 1.0, 1.0))
+
 
 class SceneObject:
     """An object in the 3D simulation scene."""
@@ -69,6 +73,7 @@ class SceneObject:
     material_id: str = ""
     visible: bool = True
     metadata: dict[str, Any] = field(default_factory=dict)
+
 
 class SimGrid3DEngine(ABC):
     """Abstract 3D simulation engine.
@@ -129,4 +134,3 @@ class SimGrid3DEngine(ABC):
     def get_scene_objects(self) -> list[SceneObject]:
         """List all objects currently in the scene."""
         ...
-
