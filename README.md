@@ -11,9 +11,10 @@
 ## Overview
 
 The **EthosAI® World SDK** provides everything you need to create
-World Packs — modular 3D environments that run on the EthosAI®
-platform. World Packs can simulate physics, import CAD models,
-run FEM analyses, and more.
+World Packs — modular 3D environments designed for the EthosAI®
+platform. This public SDK intentionally contains interfaces, schemas,
+models and examples only. Runtime implementations, commercial platform
+services and customer delivery code are not part of this repository.
 
 ### What's included
 
@@ -29,7 +30,7 @@ run FEM analyses, and more.
 ## Installation
 
 ```bash
-pip install ethosai-world-sdk
+pip install ethosai-sdk
 ```
 
 Or install from source:
@@ -75,12 +76,15 @@ class MyWorld(WorldManager):
 }
 ```
 
-### 3. Run it
+### 3. Run the included example
 
 ```bash
-ethosai-world validate my-world/
-ethosai-world run my-world/
+python examples/hello_world/hello_world.py
 ```
+
+The public SDK does not currently ship a command-line runner. Host
+applications should import the interfaces and validate manifests with
+their own release pipeline.
 
 ---
 
@@ -118,9 +122,15 @@ World Pack that creates a rotating cube with basic physics.
 
 ## API Documentation
 
-- [BlockWorld API](docs/api/BlockWorld-API.md)
-- [SpaceWorld API](docs/api/SpaceWorld-API.md)
-- [Profession Package Developer Guide](docs/guides/developer-guide.md)
+| Area | Public surface |
+|------|----------------|
+| World interfaces | [ethosai_sdk/interfaces/world_base.py](ethosai_sdk/interfaces/world_base.py) |
+| SimGrid interfaces | [ethosai_sdk/interfaces/simgrid_engine.py](ethosai_sdk/interfaces/simgrid_engine.py) |
+| Physics interfaces | [ethosai_sdk/interfaces/physics.py](ethosai_sdk/interfaces/physics.py) |
+| CAD import interfaces | [ethosai_sdk/interfaces/cad_importer.py](ethosai_sdk/interfaces/cad_importer.py) |
+| FEM interfaces | [ethosai_sdk/interfaces/fem_solver.py](ethosai_sdk/interfaces/fem_solver.py) |
+| Schemas | [ethosai_sdk/schemas/](ethosai_sdk/schemas/) |
+| Hello World example | [examples/hello_world/](examples/hello_world/) |
 
 ---
 
@@ -146,7 +156,7 @@ before submitting a PR. All contributions are subject to our
 This project is licensed under the
 [Mozilla Public License 2.0](LICENSE).
 
-EthosAI® is a trademark of Robert Alexander Massinger.
+EthosAI® is a registered trademark of Robert Alexander Massinger.
 See [Trademark Policy](TRADEMARK.md).
 
 ---

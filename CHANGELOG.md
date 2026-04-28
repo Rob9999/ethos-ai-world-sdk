@@ -11,6 +11,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [1.199.0] — 2026-04-28
+
+### Changed
+- README aligned with the actual `ethosai-sdk` package name.
+- Removed non-existent CLI commands from public documentation.
+- Replaced missing API-documentation links with the current public SDK surface.
+- Public package metadata aligned with release version `1.199.0`.
+
 ### Added
 - ABC Interfaces: WorldManager, SimGrid3DEngine, PhysicsSimulator,
   CADImporter, FEMSolver, Material

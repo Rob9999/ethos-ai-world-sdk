@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ethosai-sdk"
-version = "0.1.0"
+version = "1.199.0"
 description = "EthosAI (registered trademark) World SDK - interfaces and schemas for World Pack development."
 readme = "README.md"
 license = {text = "MPL-2.0"}
@@ -26,5 +26,5 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/EthosAI/ethos-ai-world-sdk"
-Documentation = "https://ethosai.dev/docs/sdk"
+Homepage = "https://github.com/Rob9999/ethos-ai-world-sdk"
+Documentation = "https://github.com/Rob9999/ethos-ai-world-sdk#readme"

@@ -113,3 +113,12 @@ def _default_scene() -> dict[str, Any]:
             ],
         },
     }
+
+
+if __name__ == "__main__":
+    demo_context: dict[str, Any] = {"pack_path": str(Path(__file__).parent)}
+    demo_context = on_init(demo_context)
+    on_start(demo_context)
+    for _ in range(100):
+        on_tick(demo_context, dt=1 / 60)
+    on_stop(demo_context)
