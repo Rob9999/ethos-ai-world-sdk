@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ethosai-sdk"
 version = "0.1.0"
-description = "EthosAI World SDK — interfaces and schemas for World Pack development."
+description = "EthosAI (registered trademark) World SDK - interfaces and schemas for World Pack development."
 readme = "README.md"
 license = {text = "MPL-2.0"}
 requires-python = ">=3.10"
