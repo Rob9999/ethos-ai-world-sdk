@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "display_name": "Hello World",
     "description": "Minimal example World Pack — a single rotating cube.",
-    "author": "EthosAI® SDK Team",
+    "author": "EthosAI™ SDK Team",
     "entry_point": "hello_world.HelloWorld",
     "min_sdk_version": "0.1.0",
     "tags": [

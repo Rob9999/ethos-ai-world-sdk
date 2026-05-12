@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MPL-2.0
 
-"""EthosAI® SDK Interfaces."""
+"""EthosAI™ SDK Interfaces."""
 
 from ethosai_sdk.interfaces.world_base import *  # noqa: F401,F403
 from ethosai_sdk.interfaces.simgrid_engine import *  # noqa: F401,F403

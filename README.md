@@ -1,6 +1,6 @@
-# EthosAI® World SDK
+# EthosAI™ World SDK
 
-> Build World Packs for the EthosAI® Platform — interfaces, schemas,
+> Build World Packs for the EthosAI™ Platform — interfaces, schemas,
 > and tools for creating immersive AI environments.
 
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-brightgreen.svg)](https://opensource.org/licenses/MPL-2.0)
@@ -10,8 +10,8 @@
 
 ## Overview
 
-The **EthosAI® World SDK** provides everything you need to create
-World Packs — modular 3D environments designed for the EthosAI®
+The **EthosAI™ World SDK** provides everything you need to create
+World Packs — modular 3D environments designed for the EthosAI™
 platform. This public SDK intentionally contains interfaces, schemas,
 models and examples only. Runtime implementations, commercial platform
 services and customer delivery code are not part of this repository.
@@ -156,8 +156,10 @@ before submitting a PR. All contributions are subject to our
 This project is licensed under the
 [Mozilla Public License 2.0](LICENSE).
 
-EthosAI® is a registered trademark of Robert Alexander Massinger.
-See [Trademark Policy](TRADEMARK.md).
+EthosAI™ is a trademark application pending before the German Patent and Trade Mark Office.
+The EthosAI™ trademark is owned by Robert Alexander Massinger.
+This open-source license does not grant trademark rights.
+See [Trademark Policy](TRADEMARK.md) and [Brand Status](BRAND.md).
 
 ---
 

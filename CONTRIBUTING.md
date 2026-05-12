@@ -1,4 +1,4 @@
-# Contributing to EthosAI® World SDK
+# Contributing to EthosAI™ World SDK
 
 Thank you for your interest in contributing!
 
